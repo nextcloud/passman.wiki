@@ -2,7 +2,7 @@ Before a release, the following things must have been tested.
 
 - Vaults
   - Creating a vault
-  - Renaming a vault
+  - Renaming a vault (under settings -> general settings)
   - Change vault password
 
 - Overview page (when logged into a vault)
