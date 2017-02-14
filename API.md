@@ -1,1 +1,1 @@
--
+See https://github.com/nextcloud/passman/blob/master/docs/api.md
