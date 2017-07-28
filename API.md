@@ -1,7 +1,7 @@
 Passman offers a api for extensions.
 
 
-##Table of Contents
+## Table of Contents
 - [Authentication](#authentication)
 - [Get vaults](#get-vaults-get)
 - [Get vault](#get-vault-get)
@@ -9,7 +9,7 @@ Passman offers a api for extensions.
 - [Update credential](#update-credential-patch)
 - [Decrypting Credentials / challenge password ](#decrypting-credentials--challenge-password)
 
-##Authentication 
+## Authentication 
 All apps must authenticate.   
 For example in JS it would be:   
 ```
@@ -26,7 +26,7 @@ Connectivity via http is possible, but you *MUST* warn that their login credenti
 The credentials from passman are still send encrypted if http is used.
        
       
-###Get vaults [GET]
+### Get vaults [GET]
 `/apps/passman/api/v2/vaults`   
 This will return a list of vaults.   
 A vault consists of the following properties:
@@ -51,7 +51,7 @@ Short description of the fields:
 - `challenge_password` - Encrypted challenge password, you can use this to check if the user provided a correct password.
 
 
-###Get vault [GET]
+### Get vault [GET]
 `/apps/passman/api/v2/vaults/{vault_guid}`   
 To request the credentials.   
 This will return the requested vault and it's credentials
@@ -69,7 +69,7 @@ vault_settings:null
 ```   
 To see how a credential is build up (which fields), see [create new credential](#Create new credential).
 
-###Create new credential [POST]
+### Create new credential [POST]
 `/api/v2/credentials`   
 Fields:
 ```$xslt
@@ -122,7 +122,7 @@ See [create new credential](#Create new credential).
 
 
 
-###Decrypting Credentials / challenge password 
+### Decrypting Credentials / challenge password 
 For the client side encryption we use [sjcl](https://github.com/bitwiseshiftleft/sjcl)   
 To decrypt (and test if a valid key is given):
 ```$xslt
