@@ -43,7 +43,7 @@ A vault consists of the following properties:
 ```
 Short description of the fields:
 - `vault_id` -Id of the vault, only used within queries
-- `vault_guid` - The guid of the vault, use this when making requests
+- `guid` - The guid of the vault, use this when making requests
 - `name` - The name of the vault
 - `created` - Timestamp when the vault was created
 - `public_sharing_key` - The public sharing key 
