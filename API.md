@@ -116,9 +116,9 @@ When posting to the endpoint the following fields are required:
 - `label`
 - `vault_id`
 
-###Update credential [PATCH]
+### Update credential [PATCH]
 `/api/v2/credentials/{credential_guid}`   
-See [create new credential](#Create new credential).
+See [create new credential](#create-new-credential-post).
 
 
 
