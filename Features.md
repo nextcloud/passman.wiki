@@ -10,7 +10,3 @@
 | Actionable Password Strength Report |  |  |  |  |  |  |  |  |
 | Browser Menu Of Logins |  |  |  |  |  |  |  |  |
 | Application Passwords |  |  |  |  |  |  |  |  |
-| Secure Sharing |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
