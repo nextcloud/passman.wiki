@@ -6,6 +6,7 @@
 | Client side encryption | ✔️ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
 | Browser extension | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Android App | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Multiple password vaults | ✔️ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
 | Import From Browsers | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 | Import From Competitors | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Two-Factor Authentication | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
