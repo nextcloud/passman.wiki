@@ -14,5 +14,5 @@
 | Multiple Form-Filling Identities | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ | ✔️ |
 | Actionable Password Strength Report | ✔️ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
 | Browser Menu Of Logins | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
-| Application Passwords | ✔️ | ❌ | ✔️ |  | ✔️ | ❌ | ✔️ | ❌ |
+| Application Passwords | ✔️ | ❌ | ✔️ | ❌ | ✔️ | ❌ | ✔️ | ❌ |
 | Secure Sharing | ✔️ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |
