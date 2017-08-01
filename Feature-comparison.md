@@ -3,7 +3,7 @@
 | Price | Free | $12 - $84 / year | $29.99 / year | $39.99 / year | $12 / year | $12 - 39 / year | $29.99 / year (1 user) $59.99 / year (5 users)  | $35.88 / year (1 user) $59.88 / year (family) |
 | Self hosted | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Server side encryption | ✔️ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
-| Client side encryption | ✔️ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
+| Client side encryption | ✔️ | ❓ | ❓ | ❓ | ✔️ | ❓ | ❓ | ❓ |
 | Browser extension | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Android App | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Multiple password vaults | ✔️ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ | ❓ |
