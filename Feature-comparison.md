@@ -1,4 +1,4 @@
-If you see wrong info in the table, feel free to open an issue.
+If you see wrong info in the table, feel free to open an [issue](https://github.com/nextcloud/passman/issues/new).
 
 | | Passman                             | ocPasswords | Zoho Vault | Sticky Password Premium | Dashlane 4    | LastPass 4.0 Premium | LogMeOnce Password Management           | Keeper Password Manager | 1Password                                      |                                               | 
 |--|-------------------------------------|-------------|------------|-------------------------|---------------|----------------------|-----------------------------------------|-------------------------|------------------------------------------------|-----------------------------------------------| 
