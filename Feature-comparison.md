@@ -1,3 +1,5 @@
+If you see wrong info in the table, feel free to open an issue.
+
 | | Passman                             | ocPasswords | Zoho Vault | Sticky Password Premium | Dashlane 4    | LastPass 4.0 Premium | LogMeOnce Password Management           | Keeper Password Manager | 1Password                                      |                                               | 
 |--|-------------------------------------|-------------|------------|-------------------------|---------------|----------------------|-----------------------------------------|-------------------------|------------------------------------------------|-----------------------------------------------| 
 | Price                               | Free        | Free       | $12 - $84 / year        | $29.99 / year | $39.99 / year        | $24 / year (single) $48 / year (family) | $12 - 39 / year         | $29.99 / year (1 user) $59.99 / year (5 users) | $35.88 / year (1 user) $59.88 / year (family) | 
