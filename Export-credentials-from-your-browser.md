@@ -8,4 +8,4 @@
 
 ## Firefox
 
-- Use https://addons.mozilla.org/fr/firefox/addon/password-exporter/
+- Use https://addons.mozilla.org/en/firefox/addon/password-exporter/
