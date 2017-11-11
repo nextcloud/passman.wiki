@@ -1,3 +1,4 @@
+<h3>Solution 1</h3>
 You may experience problems when using the Lastpass instructions for exporting to a CSV file.
 
 Their instructions as found here: [https://lastpass.com/support.php?cmd=showfaq&id=1206 Lastpass Export] end up having you view the export in a browser tab and the select and copy it into a Notepad file and finally to save it as a CSV (with Unicode dropdown selected)
@@ -9,3 +10,6 @@ An easy fix for this is to download the free and superior notepad software [http
 Repeating the same steps but saving as a CSV from Notepad++ has proved successful. It appears something in the encoding from Windows Notepad is creating a problem during the import however Notepad++ presents no problems.
 
 I have authored this document and successfully imported 800+ passwords from Lastpass using the above fix.
+
+<h3>Solution 2</h3>
+I have also been informed by a few different sources that deleting any entries of 'Secure Notes' would also get the job done re; https://github.com/nextcloud/passman/issues/399
