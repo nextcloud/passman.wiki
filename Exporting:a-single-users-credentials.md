@@ -15,7 +15,7 @@ This action will cause a file to be downloaded.  You should do this periodically
  
 ![Passman Export](http://compumatter.com/test/passman/passman-export.png)
 
-<h3>Known Problem and Solution</h3>
+<h3>Known Problem and Solution - affects some users</h3>
 
 * Problem: export fails to create a file.  Hangs on Decrypting credentials and the file is never created
 * Solution: A hack discovered by user OS3DrNick at https://github.com/nextcloud/passman/issues/264 resolves this.
