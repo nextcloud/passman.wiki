@@ -10,7 +10,8 @@ Login to cloud.yourdomain.ext as the user who owns the vault we wish to export
 * Click the export button.
 
 This action will cause a file to be downloaded.  You should do this periodically and then store that file in a well known place that you can remember to find it in the future
-[[File:Passman-export.png|none|thumb|Passman Export Procedure]]
+ 
+![Passman Export](http://compumatter.com/test/passman/passman-export.png)
 
 Problems and Solutions
 * Problem: export fails to create a file.  Hangs on Decrypting credentials and the file is never created
