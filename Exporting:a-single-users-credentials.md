@@ -18,7 +18,7 @@ This action will cause a file to be downloaded.  You should do this periodically
 <h3>Known Problem and Solution - affects some users</h3>
 
 * Problem: export fails to create a file.  Hangs on Decrypting credentials and the file is never created
-* Solution: A hack discovered by user OS3DrNick at https://github.com/nextcloud/passman/issues/264 resolves this.
+* Solution: A hack discovered by user OS3DrNick at https://github.com/nextcloud/passman/issues/264#issuecomment-335484072 resolves this.
 * Login through Nextcloud and then Login to your Passman Vault
 * Edit any one of your saved credentials and take the step of adding a single file to it. It can be a single one character text file. It does not matter.  Then save it.
 * Your vault will now export normally.
