@@ -2,7 +2,7 @@ Note: if the reason you are here is because you have lost your password try usin
 
 <h1>Export Procedure</h1>
 
-Login to cloud.yourdomain.ext as the user who owns the vault we wish to export
+Login to cloud.yourdomain.tld as the user who owns the vault we wish to export
 
 * In the bottom left corner choose the Settings Icon
 * Then click the subsequent Settings link within the small popup
