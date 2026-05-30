@@ -1,3 +1,7 @@
+**Well, it's very outdated (last edit: 2017), we know. It's likely that nothing here is correct anymore. A revision isn't a priority right now.**
+
+---
+
 If you see wrong info in the table, feel free to open an [issue](https://github.com/nextcloud/passman/issues/new).
 
 | | Passman                             | ocPasswords | Zoho Vault | Sticky Password Premium | Dashlane 4    | LastPass 4.0 Premium | LogMeOnce Password Management           | Keeper Password Manager | 1Password                                      |                                               | 
