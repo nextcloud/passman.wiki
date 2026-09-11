@@ -1,5 +1,8 @@
 Note: if the reason you are here is because you have lost your password try using a different browser just in case cache is causing the wrong remembered password to be inserted. Otherwise unfortunately there is no recovery process.  That is why exporting before hand is so important.
 
+> **Admin / disaster recovery?** The UI export requires the vault password and covers only one vault at a time.
+> For full instance backups via OCC see [OCC Backup and Restore](Backup-and-restore).
+
 <h1>Export Procedure</h1>
 
 Login to cloud.yourdomain.tld as the user who owns the vault we wish to export
