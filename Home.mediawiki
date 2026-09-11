@@ -1,3 +1,46 @@
-* [[Importing:Lastpass|Importing A Lastpass CSV File]]
-* [[Exporting:a single users credentials|Exporting A Users Credentials / Vault to a CSV or JSON file for safe keeping]]
-* [[Backup-and-restore|OCC Backup and Restore (admin / disaster recovery)]]
+== Passman ==
+
+End-to-end encrypted password manager for Nextcloud. Vault contents are encrypted client-side with your vault password — the server never sees them in plain text.
+
+----
+
+=== For users ===
+
+{| class="wikitable"
+|-
+| [[Installation]] || Install the app from the Nextcloud app store, archive or git.
+|-
+| [[Sharing]] || Share individual credentials with other Nextcloud users via RSA key exchange.
+|-
+| [[Importing:Lastpass|Import from LastPass]] || Import a LastPass CSV export.
+|-
+| [[Import-credentials|Import credentials]] || General credential import.
+|-
+| [[Export-credentials-from-your-browser|Export from your browser]] || Get credentials out of Chrome / Firefox first.
+|-
+| [[Exporting:a single users credentials|Export your credentials]] || Export a vault to CSV or JSON via the UI (requires your vault password).
+|}
+
+----
+
+=== For admins ===
+
+{| class="wikitable"
+|-
+| [[Backup-and-restore|Backup and restore]] || Full instance / user / vault backup and restore via <code>occ passman:backup</code> and <code>occ passman:restore</code>.
+|}
+
+Note: the OCC backup never touches e2e encryption. The [[Exporting:a single users credentials|UI export]] strips server-side encryption and requires the vault password. It is a per-user, per-vault tool, not a disaster-recovery one.
+
+----
+
+=== For developers ===
+
+{| class="wikitable"
+|-
+| [[API]] || REST API v2 reference (vaults, credentials, auth). (slightly outdates; todo)
+|-
+| [[Test-Protocol]] || Manual test checklist. (But we should have an automation for this, feel free open a pr if you wanna help xD)
+|-
+| [[Updating-your-pull-request]] || How to update a PR with the recent upstream changes.
+|}
